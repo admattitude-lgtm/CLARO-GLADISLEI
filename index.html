@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Claro</title>
+    <style>
+        :root {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+            --accent: #e60000
+        }
+
+        body {
+            margin: 0;
+            background: #f7f7f7;
+            color: #111
+        }
+
+        header {
+            background: linear-gradient(90deg, #ff4d4d, #b30000);
+            color: white;
+            padding: 18px 20px
+        }
+
+        .container {
+            max-width: 980px;
+            margin: 4px auto;
+            padding: 0 16px
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 1.5rem
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 14px;
+            margin-top: 16px
+        }
+
+        .card {
+            background: #fff;
+            padding: 14px;
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06)
+        }
+
+        .price {
+            font-weight: 700;
+            font-size: 1.15rem;
+            margin-top: 8px
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 12px;
+            border-radius: 10px;
+            background: var(--accent);
+            color: white;
+            text-decoration: none;
+            font-weight: 600
+        }
+
+        section.title {
+            margin-top: 22px
+        }
+
+        form {
+            background: #fff;
+            padding: 16px;
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+            margin-top: 18px
+        }
+
+        label {
+            display: block;
+            font-size: 0.9rem;
+            margin-top: 10px
+        }
+
+        input,
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            margin-top: 6px;
+            font-size: 0.95rem
+        }
+
+        .row {
+            display: flex;
+            gap: 10px
+        }
+
+        @media(max-width:640px) {
+            .row {
+                flex-direction: column
+            }
+        }
+
+        .actions {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            margin-top: 12px
+        }
+
+        footer {
+            color: #666;
+            text-align: center;
+            font-size: 0.9rem;
+            margin: 18px 0
+        }
+    </style>
+    </a>
+    </div>
+</head>
+
+<body>
+    <header>
+        <a target="_blank" class="whatsapp-header-btn" class="btn" onclick="sendOffer('Fale conosco')">Fale Conosco</a>
+        </a>
+        <div class="header-content">
+            <img src="img.claro.png" alt="Logo Claro" style="height: 80px; width: auto;">
+    </header>
+
+    <style>
+        header {
+
+            position: relative;
+            background: linear-gradient(90deg, #ff4d4d, #b30000);
+            color: white;
+            padding: 10px 5px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.6rem;
+        }
+
+        .whatsapp-header-btn {
+            position: absolute;
+            top: 50%;
+            right: 20px;
+            transform: translateY(-50%);
+            background-color: #f0f5f2;
+            color: rgb(231, 7, 7);
+            text-decoration: none;
+            padding: 10px 16px;
+            border-radius: 25px;
+            font-weight: 600;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+            transition: background 0.3s;
+        }
+
+        .whatsapp-header-btn:hover {
+            background-color: #1ebe5b;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                text-align: center;
+            }
+
+            .whatsapp-header-btn {
+                position: static;
+                display: inline-block;
+                transform: none;
+                margin-top: 10px;
+            }
+        }
+    </style>
+
+    <header>
+        <div class="container">
+            <h1>
+                <img src="a claro ta na sua.png" alt="A Claro tá na sua" width="500">
+            </h1>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="title">
+            <center>
+                <h2 style="font-size: 40px;">OFERTAS</h2>
+            </center>
+        </section>
+
+
+
+
+        <section class="title">
+            <h2>PESSOA FISICA</h2>
+            <div class="grid">
+                <div class="card">
+                    <strong style="font-size: 26px;">BL 600 MEGA + GLOBOPLAY</strong>
+                    <div>Wi-fi</div>
+                    <div>Instalação Grátis</div>
+                    <div>Incluso Globoplay</div>
+                    <div class="price" style="font-size: 32px;">R$ 64,90</div>
+                    <div class="price" style="font-size: 14px;">Após 6 meses R$ 99,90</div>
+                    <a class="btn" href="#" onclick="sendOffer('BL 600 MEGA + GLOBOPLAY - R$ 64,90')">Tenho
+                        interesse</a>
+                </div>
+
+                <div class="card">
+                    <strong style="font-size: 26px;">600 MEGA + BOX CLARO TV</strong>
+                    <div>Wi-fi</div>
+                    <div>Instalação Grátis</div>
+                    <div>+120 canais</div>
+                    <div>Incluso: Globoplay, Netflix, Apple TV, HBO Max</div>
+                    <div class="price" style="font-size: 32px;">R$ 159,90</div>
+                    <div class="price" style="font-size: 14px;">Após 6 meses R$ 189,90</div>
+                    <a class="btn" href="#" onclick="sendOffer('600 MEGA + BOX CLARO TV - R$ 159,90')">Tenho interesse</a>
+                </div>
+                <div class="card">
+                    <strong style="font-size: 26px;">BOX CLARO TV</strong>
+                    <div>Leve para onde quiser</div>
+                    <div>Autoinstalável</div>
+                    <div>+120 canais</div>
+                    <div>Incluso: Globoplay, Netflix, Apple TV, HBO Max</div>
+                    <div class="price" style="font-size: 32px;">R$ 119,90</div>
+                    <a class="btn" href="#" onclick="sendOffer('BOX CLARO TV - R$ 119,90')">Tenho interesse</a>
+                </div>
+            </div>
+        </section>
+        <section class="title">
+            <h2>EMPRESAS (EXCLUSIVO PARA CNPJ)</h2>
+            <div class="grid">
+                <div class="card">
+                    <strong style="font-size: 26px;">BL 600 MEGA CLARO EMPRESAS (CNPJ)</strong>
+                    <div>Wif-fi</div>
+                    <div>Instalação Grátis</div>
+                    <div class="price" style="font-size: 32px;">R$ 64,90</div>
+                    <div class="price" style="font-size: 14px;">Após 6 meses R$ 99,90</div>
+                    <a class="btn" href="#" onclick="sendOffer('BL 600 MEGA CLARO EMPRESAS (CNPJ) - R$ 64,90')">Tenho
+                        interesse</a>
+                </div>
+
+                <div class="card">
+                    <strong style="font-size: 26px;">BL 600 MEGA + FONE FIXO CLARO EMPRESAS (CNPJ)</strong>
+                    <div>Wif-fi</div>
+                    <div>Instalação Grátis</div>
+                    <div>Telefone Fixo</div>
+                    <div class="price" style="font-size: 32px;">R$ 79,90</div>
+                    <div class="price" style="font-size: 14px;">Após 6 meses R$ 109,90</div>
+                    <a class="btn" href="#"
+                        onclick="sendOffer('BL 600 MEGA + FONE FIXO CLARO EMPRESAS (CNPJ) - R$ 79,90')">Tenho
+                        interesse</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formulário abaixo das ofertas -->
+        <form id="leadForm" onsubmit="sendForm(event)">
+            <h2>Solicitar contato</h2>
+
+            <label for="nome">Nome ou Razão Social</label>
+            <input id="nome" name="nome" type="text" required placeholder="Nome completo ou razão social">
+
+            <label for="telefone">Telefone de contato (com DDD)</label>
+            <input id="telefone" name="telefone" type="tel" required placeholder="(35) 9xxxx-xxxx">
+
+            <label for="email">E‑mail</label>
+            <input id="email" name="email" type="email" required placeholder="seu@email.com">
+
+            <label for="endereco">Endereço</label>
+            <input id="endereco" name="endereco" type="text" required placeholder="Rua, número, bairro">
+
+            <div class="row">
+                <div style="flex:1">
+                    <label for="cep">CEP</label>
+                    <input id="cep" name="cep" type="text" required placeholder="00000-000">
+                </div>
+                <div style="flex:1">
+                    <label for="interesse">Qual oferta de interesse (opcional)</label>
+                    <select id="interesse" name="interesse">
+                        <option value="">-- selecionar --</option>
+                        <option>BL 600 MEGA + GLOBOPLAY - R$ 64,90</option>
+                        <option>600 MEGA + BOX CLARO TV - R$ 159,90</option>
+                        <option>BOX CLARO TV - R$ 119,90</option>
+                        <option>BL 600 MEGA CLARO EMPRESAS (CNPJ) - R$ 64,90</option>
+                        <option>BL 600 MEGA + FONE FIXO CLARO EMPRESAS (CNPJ) - R$ 79,90</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button type="submit" class="btn">Enviar formulário via WhatsApp</button>
+                <div style="font-size:0.9rem;color:#666">Ou clique em qualquer oferta acima para enviar interesse
+                    rápido.</div>
+            </div>
+        </form>
+
+        <footer>
+            <div>Atendimento WhatsApp: <strong>(35) 98403-4499</strong></div>
+        </footer>
+    </main>
+
+    <script>
+        const WA_NUMBER = '5535984034499'; // número usado no link wa.me (55 + DDD + telefone)
+
+        function sendOffer(offerText) {
+            const message = `Tenho interesse na oferta: ${offerText}`;
+            const url = `https://wa.me/${WA_NUMBER}?text=` + encodeURIComponent(message);
+            window.open(url, '_blank');
+        }
+
+        function sendForm(e) {
+            e.preventDefault();
+            const nome = document.getElementById('nome').value.trim();
+            const telefone = document.getElementById('telefone').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const endereco = document.getElementById('endereco').value.trim();
+            const cep = document.getElementById('cep').value.trim();
+            const interesse = document.getElementById('interesse').value;
+
+            if (!nome || !telefone || !email || !endereco || !cep) {
+                alert('Por favor preencha todos os campos obrigatórios.');
+                return;
+            }
+
+            let message = `Solicito contato para orçamento.\nNome/Razão: ${nome}\nTelefone: ${telefone}\nE-mail: ${email}\nEndereço: ${endereco}\nCEP: ${cep}`;
+            if (interesse) message += `\nInteresse: ${interesse}`;
+
+            const url = `https://wa.me/${WA_NUMBER}?text=` + encodeURIComponent(message);
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+
+</html>
